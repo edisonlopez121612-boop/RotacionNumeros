@@ -1,5 +1,8 @@
-﻿namespace RotacionesNumero
+﻿namespace RotacionNumeros
 {
+    /// <summary>    
+    /// Proporciona métodos utilitarios para manipulación de arreglos.  
+    /// </summary>
     public static class ArrayHelper
     {
         /// <summary>
@@ -21,14 +24,23 @@
         }
     }
 
+    /// <summary>
+    /// Clase principal de ejecución.
+    /// </summary>
     internal class Program
     {
+        /// <summary>
+        /// Punto de entrada principal.
+        /// </summary>
         static void Main()
         {
             int[] ArrNumeros = { 1, 2, 3, 4 };
-            int IntRotaciones = 2;
+            int IntRotaciones = 5;
             int[] ArrResultado = ArrayHelper.RotacionDerecha(ArrNumeros, IntRotaciones);
+            Console.WriteLine($"Array Original: {string.Join(", ", ArrNumeros)}");
+            Console.WriteLine($"Número de Rotaciones: {IntRotaciones}");
             Console.WriteLine($"Resultado: {string.Join(", ", ArrResultado)}");
+
         }
     }
 }
